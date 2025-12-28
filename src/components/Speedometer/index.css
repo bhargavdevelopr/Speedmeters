@@ -1,0 +1,77 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #07080c;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.app-heading {
+  font-family: 'Roboto';
+  font-size: 36px;
+  font-weight: bold;
+  color: #ffffff;
+  padding: 20px;
+}
+@media screen and (min-width: 768px) {
+  .heading {
+    font-size: 48px;
+  }
+}
+.image {
+  height: 150px;
+  width: 500px;
+  padding: 10px;
+}
+@media screen and (min-width: 768px) {
+  .image {
+    height: 180px;
+    width: 700px;
+  }
+}
+.bottom-container {
+  background-color: #07080c;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.speed-heading {
+  font-family: 'Roboto';
+  font-size: 25px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+.speed-description {
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 300;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px;
+}
+.button {
+  height: 40px;
+  width: 90px;
+  font-family: 'Roboto';
+  font-size: 10px;
+  font-weight: 200;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  border-style: none;
+  margin: 15px;
+  padding: 10px;
+}
+.accelerate {
+  background-color: #0b69ff;
+  color: #ffffff;
+}
+.brake {
+  background-color: transparent;
+  color: #94a3b8;
+}
